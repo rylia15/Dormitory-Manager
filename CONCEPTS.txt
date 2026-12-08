@@ -1,0 +1,16 @@
+SEBESTA 11TH EDITION - MCO DEFENSE GUIDE
+
+Ch 1: Readability and reliability - descriptive names, input validation.
+Ch 5: Names, bindings and scopes - script.js: user, rows, local rent in loop; const and let. JavaScript is lexically scoped and dynamically typed.
+Ch 6: Data types - script.js: schema object, arrays, strings, numbers, Boolean admin() result; server.js: values() explicitly converts inputs.
+Ch 7: Expressions and assignments - Rent.balance(), expected += rent.amount, logical comparisons in paymentStatus().
+Ch 8: Statement-level control structures - script.js: paymentStatus() if/else, edit() switch, load() for-of loop.
+Ch 9: Subprograms - script.js: money(amount), api(path, method, body), edit(r = {}), run(fn). JS passes values, including object reference values; not pass-by-reference parameter binding.
+Ch 11: Encapsulation constructs - db.js exports database pool; Rent groups data and behavior but uses public properties, not strict data hiding.
+Ch 12: OOP - script.js: Rent constructor, this, instance methods and new Rent(record). No artificial inheritance or polymorphism.
+Ch 14: Exception/event handling - script.js: api() try/catch, run() error handling, oninput/onsubmit/onclick. server.js throws validation errors.
+Ch 15: Functional concepts - script.js: filter(), find(), map(), callback functions. This is a multi-paradigm JavaScript program, not a purely functional language.
+
+Async/await is used for nonblocking I/O; it does not by itself demonstrate parallel threads (Ch 13). Chapters 3, 4, 10, 13 and 16 are not intentionally implemented as separate features. No compiler, parser or logic programming engine is needed for a CRUD application.
+
+Demo limitations: shared tenant password; SMTP must be configured; current-month invoice regenerates if deleted; full MySQL and browser integration testing required.
